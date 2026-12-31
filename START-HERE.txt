@@ -1,0 +1,11 @@
+SlideForge AI • Windows
+1. Poora ZIP extract karein. Node.js 24 LTS installed hona chahiye.
+2. Start-Windows.cmd double click karein. CMD open rakhein.
+3. Browser mein http://127.0.0.1:5173 open hoga.
+4. Baghair key ke test karne ke liye Notes par click karein. Title likhein aur examples/solar.txt ka text notes mein paste karein.
+5. Create outline > Design slides > Quality > Export > PowerPoint.
+6. Topic se automatic writing ke liye Edit-Keys.cmd kholein. Gemini ya Groq ki key add karein, save karein aur server restart karein.
+7. Smart default hai. Notes mein built-in images use hoti hain. Online images ke liye Advanced settings > Visuals > Online choose karein.
+8. AI script ke liye Advanced settings me AI script select karein. Topic mode aur AI key chahiye.
+9. Private documents cloud AI ko na bhejein. .env ko GitHub par upload na karein.
+10. Zyada tafseel README.md mein hai.

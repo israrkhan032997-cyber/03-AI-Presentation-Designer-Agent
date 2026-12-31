@@ -1,0 +1,12 @@
+SlideForge AI | Image matching update
+Extract this release into a fresh directory. Copy your existing .env into the folder containing Start-Windows.cmd. Stop the previous app with Ctrl+C, open Start-Windows.cmd and refresh with Ctrl+F5. No new API key, npm install or separate model server is required for Smart mode.
+
+Advanced settings > Visuals
+Smart (default) searches online for eligible AI-written slides and uses the built-in library for local Notes drafts. Use Online explicitly to search for local slides. The browser sends search phrases to Openverse and Wikimedia Commons and loads matching photos from their source hosts. Online access, quotas, CORS and available licenses vary. The existing Gemini key can rank up to three thumbnails against the title and points when writing with Gemini or Auto. Groq-only and local Notes use keyword and image-detail checks. These checks can make mistakes.
+Built-in stays offline for image selection. It includes 25 photos and 158 graphics. None skips automatic matching.
+Local CLIP is optional. It still searches online. The first use downloads model files from Hugging Face and may fetch runtime assets. This can take significant time and memory. Scoring runs in your browser. If the model cannot run the app uses keyword matching. Choose Smart for a lightweight experience.
+
+Slide editor > Image
+Use Match image or Regenerate image. This searches for an alternative, not AI image synthesis. Type English keywords to narrow the subject. Search online shows candidates for manual review. Click a suggestion to replace the photo. Upload photo accepts your own pictures. If there is no suitable automatic match, an existing picture stays in place. A new slide can use a matched graphic or remain text-only. Quality shows the selection method.
+
+For private decks, stay in local Notes with Built-in, avoid online search and external providers. Source credits are included at export. Check the photographer, license, attribution and photo relevance before publishing. Old decks are not silently reprocessed. Reopen the slide and use the Image tab.
